@@ -160,4 +160,12 @@
     <string name="ax_blur_enabled_title">Advanced backdrop blur (ax_blur)</string>
     <string name="ax_blur_enabled_summary">Use BlurEngine live backdrop blur on Dynamic Island, notifications, and shelf</string>
 
+    <!-- Privacy fake location -->
+    <string name="plus_fake_location_category_title">Fake location</string>
+    <string name="fake_location_enabled_title">Fake location for selected apps</string>
+    <string name="fake_location_enabled_summary">Return chosen coordinates only to selected apps (other apps and emergency calls keep real GPS)</string>
+    <string name="fake_location_preset_title">Location preset</string>
+    <string name="fake_location_apps_title">Target apps</string>
+    <string name="fake_location_apps_summary">Choose which user apps receive the fake location</string>
+
 </resources>

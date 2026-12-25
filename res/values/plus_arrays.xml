@@ -195,4 +195,29 @@
         <item>3600000</item>
     </string-array>
 
+    <!-- Privacy fake location presets -->
+    <string-array name="plus_fake_location_entries">
+        <item>Null Island (0, 0)</item>
+        <item>New Delhi</item>
+        <item>Mumbai</item>
+        <item>Bengaluru</item>
+        <item>London</item>
+        <item>New York</item>
+        <item>Singapore</item>
+        <item>Tokyo</item>
+        <item>Berlin</item>
+    </string-array>
+
+    <string-array name="plus_fake_location_values" translatable="false">
+        <item>0.0,0.0</item>
+        <item>28.6139,77.2090</item>
+        <item>19.0760,72.8777</item>
+        <item>12.9716,77.5946</item>
+        <item>51.5072,-0.1276</item>
+        <item>40.7128,-74.0060</item>
+        <item>1.3521,103.8198</item>
+        <item>35.6762,139.6503</item>
+        <item>52.5200,13.4050</item>
+    </string-array>
+
 </resources>
