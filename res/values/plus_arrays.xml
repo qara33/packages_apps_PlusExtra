@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LOS+ Community Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!-- Must match DeviceKeysConstants.Action ordinals -->
+    <string-array name="plus_shake_gestures_action_entries">
+        <item>No action</item>
+        <item>Open/close menu</item>
+        <item>Open/close recents</item>
+        <item>Search assistant</item>
+        <item>Voice search</item>
+        <item>In-app search</item>
+        <item>Launch camera</item>
+        <item>Turn screen off</item>
+        <item>Last app</item>
+        <item>Split screen</item>
+        <item>Kill foreground app</item>
+        <item>Play/pause media</item>
+        <item>Take screenshot</item>
+        <item>Partial screenshot</item>
+        <item>Cycle ringer mode</item>
+        <item>Toggle flashlight</item>
+    </string-array>
+
+    <string-array name="plus_shake_gestures_action_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+    </string-array>
+
+    <!-- Dynamic Bar expanded card styles -->
+    <string-array name="plus_dynamic_bar_card_style_entries">
+        <item>Frosted</item>
+        <item>Shade colors</item>
+        <item>Solid black</item>
+    </string-array>
+
+    <string-array name="plus_dynamic_bar_card_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <!-- Dynamic Bar island styles -->
+    <string-array name="plus_dynamic_bar_island_style_entries">
+        <item>Capsule pill</item>
+        <item>Lens ring</item>
+    </string-array>
+
+    <string-array name="plus_dynamic_bar_island_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+
+    <!-- QS panel style -->
+    <string-array name="plus_qs_panel_style_entries">
+        <item>Card style</item>
+        <item>Classic style</item>
+    </string-array>
+
+    <string-array name="plus_qs_panel_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+
+    <!-- QS tile corner shapes -->
+    <string-array name="plus_qs_tile_shape_entries">
+        <item>Default</item>
+        <item>Rounded square</item>
+        <item>Square</item>
+        <item>Circle</item>
+    </string-array>
+
+    <string-array name="plus_qs_tile_shape_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <!-- Classic QS icon shapes -->
+    <string-array name="plus_qs_tile_icon_shape_entries">
+        <item>Circle</item>
+        <item>Rounded square</item>
+        <item>Squircle</item>
+        <item>Square</item>
+        <item>Teardrop</item>
+        <item>Pebble</item>
+        <item>Hexagon</item>
+        <item>Rounded hexagon</item>
+        <item>Cookie (4-sided)</item>
+        <item>Cookie (7-sided)</item>
+        <item>Outline</item>
+        <item>Dotted circle</item>
+        <item>Icons only</item>
+    </string-array>
+
+    <string-array name="plus_qs_tile_icon_shape_values" translatable="false">
+        <item>circle</item>
+        <item>ios_rounded_square</item>
+        <item>squircle</item>
+        <item>square</item>
+        <item>teardrop</item>
+        <item>pebble</item>
+        <item>hexagon</item>
+        <item>rounded_hexagon</item>
+        <item>four_sided_cookie</item>
+        <item>seven_sided_cookie</item>
+        <item>outline_style</item>
+        <item>dotted_circle</item>
+        <item>just_icons</item>
+    </string-array>
+
+    <!-- Dynamic Bar keyguard battery chip modes -->
+    <string-array name="plus_dynamic_bar_keyguard_battery_mode_entries">
+        <item>Hidden</item>
+        <item>Charging only</item>
+        <item>Always</item>
+    </string-array>
+
+    <string-array name="plus_dynamic_bar_keyguard_battery_mode_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <!-- Dynamic Bar lyrics language -->
+    <string-array name="plus_dynamic_bar_lyrics_language_entries">
+        <item>Original</item>
+        <item>Romanized</item>
+        <item>Translated</item>
+    </string-array>
+
+    <string-array name="plus_dynamic_bar_lyrics_language_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+
+    <!-- Reality display engine -->
+    <string-array name="display_engine_mode_entries">
+        <item>Off</item>
+        <item>X-Reality</item>
+        <item>Vivid</item>
+        <item>Triluminous Pro</item>
+        <item>Natural</item>
+        <item>Cinema</item>
+        <item>Reading</item>
+    </string-array>
+
+    <string-array name="display_engine_mode_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+    </string-array>
+
+    <!-- Clipboard auto-clear timeout -->
+    <string-array name="plus_clipboard_timeout_entries">
+        <item>30 seconds</item>
+        <item>1 minute</item>
+        <item>2 minutes</item>
+        <item>5 minutes</item>
+        <item>10 minutes</item>
+        <item>30 minutes</item>
+        <item>1 hour (default)</item>
+    </string-array>
+
+    <string-array name="plus_clipboard_timeout_values" translatable="false">
+        <item>30000</item>
+        <item>60000</item>
+        <item>120000</item>
+        <item>300000</item>
+        <item>600000</item>
+        <item>1800000</item>
+        <item>3600000</item>
+    </string-array>
+
+</resources>
