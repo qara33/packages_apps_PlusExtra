@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LOS+ Community Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:key="plus_dynamic_bar_screen"
+    android:title="@string/dynamic_bar_category_title">
+
+    <com.crdroid.settings.preferences.SecureSettingSwitchPreference
+        android:key="ax_dynamic_bar_enabled"
+        android:title="@string/dynamic_bar_enabled_title"
+        android:summary="@string/dynamic_bar_enabled_summary"
+        android:defaultValue="false" />
+
+    <Preference
+        android:key="ax_dynamic_bar_events_screen"
+        android:title="@string/dynamic_bar_events_title"
+        android:summary="@string/dynamic_bar_events_summary"
+        android:dependency="ax_dynamic_bar_enabled"
+        android:fragment="com.losplus.extra.DynamicBarEventsFragment" />
+
+    <PreferenceCategory
+        android:key="dynamic_bar_island_category"
+        android:title="@string/plus_dynamic_bar_island_category_title">
+
+        <com.crdroid.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_center_island"
+            android:title="@string/dynamic_bar_center_island_title"
+            android:summary="@string/dynamic_bar_center_island_summary"
+            android:defaultValue="false"
+            android:dependency="ax_dynamic_bar_enabled" />
+
+        <com.crdroid.settings.preferences.SecureSettingListPreference
+            android:key="ax_dynamic_bar_island_style"
+            android:title="@string/dynamic_bar_island_style_title"
+            android:summary="%s"
+            android:dialogTitle="@string/dynamic_bar_island_style_title"
+            android:entries="@array/plus_dynamic_bar_island_style_entries"
+            android:entryValues="@array/plus_dynamic_bar_island_style_values"
+            android:defaultValue="0"
+            android:dependency="ax_dynamic_bar_center_island" />
+
+        <com.crdroid.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_dynamic_bar_island_scale"
+            android:title="@string/dynamic_bar_island_scale_title"
+            android:summary="@string/dynamic_bar_island_scale_summary"
+            android:defaultValue="0"
+            android:min="-25"
+            android:max="30"
+            settings:interval="1"
+            settings:showSign="true"
+            android:dependency="ax_dynamic_bar_center_island" />
+
+        <com.crdroid.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_dynamic_bar_island_x_offset_dp"
+            android:title="@string/dynamic_bar_island_x_offset_title"
+            android:summary="@string/dynamic_bar_island_x_offset_summary"
+            android:defaultValue="0"
+            android:min="-16"
+            android:max="16"
+            settings:interval="1"
+            settings:showSign="true"
+            android:dependency="ax_dynamic_bar_center_island" />
+
+        <com.crdroid.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_dynamic_bar_island_y_offset_dp"
+            android:title="@string/dynamic_bar_island_y_offset_title"
+            android:summary="@string/dynamic_bar_island_y_offset_summary"
+            android:defaultValue="0"
+            android:min="-12"
+            android:max="12"
+            settings:interval="1"
+            settings:showSign="true"
+            android:dependency="ax_dynamic_bar_center_island" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="dynamic_bar_lockscreen_category"
+        android:title="@string/plus_dynamic_bar_lockscreen_category_title">
+
+        <com.crdroid.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_keyguard_enabled"
+            android:title="@string/dynamic_bar_keyguard_title"
+            android:summary="@string/dynamic_bar_keyguard_summary"
+            android:defaultValue="true"
+            android:dependency="ax_dynamic_bar_enabled" />
+
+        <com.crdroid.settings.preferences.SecureSettingListPreference
+            android:key="ax_dynamic_bar_keyguard_battery_chip_mode"
+            android:title="@string/dynamic_bar_keyguard_battery_mode_title"
+            android:summary="%s"
+            android:dialogTitle="@string/dynamic_bar_keyguard_battery_mode_title"
+            android:entries="@array/plus_dynamic_bar_keyguard_battery_mode_entries"
+            android:entryValues="@array/plus_dynamic_bar_keyguard_battery_mode_values"
+            android:defaultValue="1"
+            android:dependency="ax_dynamic_bar_keyguard_enabled" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="dynamic_bar_style_category"
+        android:title="@string/plus_dynamic_bar_style_category_title">
+
+        <com.crdroid.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_compact_notifications"
+            android:title="@string/dynamic_bar_compact_notifications_title"
+            android:summary="@string/dynamic_bar_compact_notifications_summary"
+            android:defaultValue="true"
+            android:dependency="ax_dynamic_bar_enabled" />
+
+        <com.crdroid.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_chip_morph"
+            android:title="@string/dynamic_bar_chip_morph_title"
+            android:summary="@string/dynamic_bar_chip_morph_summary"
+            android:defaultValue="true"
+            android:dependency="ax_dynamic_bar_enabled" />
+
+        <com.crdroid.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_haptics"
+            android:title="@string/dynamic_bar_haptics_title"
+            android:summary="@string/dynamic_bar_haptics_summary"
+            android:defaultValue="true"
+            android:dependency="ax_dynamic_bar_enabled" />
+
+        <ListPreference
+            android:key="ax_dynamic_bar_card_style"
+            android:title="@string/dynamic_bar_card_style_title"
+            android:summary="%s"
+            android:dialogTitle="@string/dynamic_bar_card_style_title"
+            android:entries="@array/plus_dynamic_bar_card_style_entries"
+            android:entryValues="@array/plus_dynamic_bar_card_style_values"
+            android:defaultValue="0"
+            android:dependency="ax_dynamic_bar_enabled"
+            android:persistent="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="dynamic_bar_lyrics_category"
+        android:title="@string/plus_dynamic_bar_lyrics_category_title">
+
+        <com.crdroid.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_dynamic_bar_lyrics"
+            android:title="@string/dynamic_bar_lyrics_title"
+            android:summary="@string/dynamic_bar_lyrics_summary"
+            android:defaultValue="true"
+            android:dependency="ax_dynamic_bar_enabled" />
+
+        <com.crdroid.settings.preferences.SecureSettingListPreference
+            android:key="ax_dynamic_bar_lyrics_language"
+            android:title="@string/dynamic_bar_lyrics_language_title"
+            android:summary="%s"
+            android:dialogTitle="@string/dynamic_bar_lyrics_language_title"
+            android:entries="@array/plus_dynamic_bar_lyrics_language_entries"
+            android:entryValues="@array/plus_dynamic_bar_lyrics_language_values"
+            android:defaultValue="0"
+            android:dependency="ax_dynamic_bar_lyrics" />
+    </PreferenceCategory>
+
+</PreferenceScreen>
