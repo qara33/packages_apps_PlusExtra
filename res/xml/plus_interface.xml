@@ -44,4 +44,50 @@
             android:dependency="window_blur_enabled" />
     </PreferenceCategory>
 
+
+    <PreferenceCategory
+        android:key="qs_category"
+        android:title="@string/plus_qs_category_title">
+
+        <com.crdroid.settings.preferences.SystemSettingListPreference
+            android:key="qs_panel_style"
+            android:title="@string/qs_panel_style_title"
+            android:summary="%s"
+            android:dialogTitle="@string/qs_panel_style_title"
+            android:entries="@array/plus_qs_panel_style_entries"
+            android:entryValues="@array/plus_qs_panel_style_values"
+            android:defaultValue="0" />
+
+        <com.crdroid.settings.preferences.SystemSettingListPreference
+            android:key="qs_tile_shape"
+            android:title="@string/qs_tile_shape_title"
+            android:summary="%s"
+            android:dialogTitle="@string/qs_tile_shape_title"
+            android:entries="@array/plus_qs_tile_shape_entries"
+            android:entryValues="@array/plus_qs_tile_shape_values"
+            android:defaultValue="0" />
+
+        <com.crdroid.settings.preferences.SystemSettingListPreference
+            android:key="qs_tile_icon_shape"
+            android:title="@string/qs_tile_icon_shape_title"
+            android:summary="%s"
+            android:dialogTitle="@string/qs_tile_icon_shape_title"
+            android:entries="@array/plus_qs_tile_icon_shape_entries"
+            android:entryValues="@array/plus_qs_tile_icon_shape_values"
+            android:defaultValue="circle" />
+
+        <com.crdroid.settings.preferences.SystemSettingSwitchPreference
+            android:key="qs_tile_label_hide"
+            android:title="@string/qs_tile_label_hide_title"
+            android:summary="@string/qs_tile_label_hide_summary"
+            android:defaultValue="false" />
+
+        <com.crdroid.settings.preferences.SecureSettingSwitchPreference
+            android:key="qs_require_unlock"
+            android:title="@string/qs_require_unlock_title"
+            android:summary="@string/qs_require_unlock_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
 </PreferenceScreen>
+
