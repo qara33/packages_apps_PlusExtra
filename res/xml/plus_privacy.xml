@@ -32,4 +32,24 @@
             android:fragment="com.losplus.extra.HideAppListFragment" />
     </PreferenceCategory>
 
+
+    <PreferenceCategory
+        android:key="sensor_block_category"
+        android:title="@string/sensor_block_title">
+
+        <com.crdroid.settings.preferences.GlobalSettingSwitchPreference
+            android:key="sensor_block"
+            android:title="@string/sensor_block_title"
+            android:summary="@string/sensor_block_summary"
+            android:defaultValue="false" />
+
+        <Preference
+            android:key="sensor_block_apps"
+            android:title="@string/add_sensor_block_package_title"
+            android:summary="@string/add_sensor_block_package_summary"
+            android:dependency="sensor_block"
+            android:fragment="com.losplus.extra.SensorBlockFragment" />
+    </PreferenceCategory>
+
 </PreferenceScreen>
+
