@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LOS+ Community Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="plus_dynamic_bar_events_screen"
+    android:title="@string/dynamic_bar_events_title">
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_media"
+        android:title="@string/dynamic_bar_event_media"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_call"
+        android:title="@string/dynamic_bar_event_call"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_notification"
+        android:title="@string/dynamic_bar_event_notification"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_app_switch"
+        android:title="@string/dynamic_bar_event_app_switch"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_clipboard"
+        android:title="@string/dynamic_bar_clipboard_title"
+        android:summary="@string/dynamic_bar_clipboard_summary"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_charging"
+        android:title="@string/dynamic_bar_event_charging"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_bluetooth"
+        android:title="@string/dynamic_bar_event_bluetooth"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_hotspot"
+        android:title="@string/dynamic_bar_event_hotspot"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_vpn"
+        android:title="@string/dynamic_bar_event_vpn"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_ringer"
+        android:title="@string/dynamic_bar_event_ringer"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_alarm"
+        android:title="@string/dynamic_bar_event_alarm"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_timer"
+        android:title="@string/dynamic_bar_event_timer"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_stopwatch"
+        android:title="@string/dynamic_bar_event_stopwatch"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_torch"
+        android:title="@string/dynamic_bar_event_torch"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_biometric_unlock"
+        android:title="@string/dynamic_bar_event_biometric_unlock"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_audio_recording"
+        android:title="@string/dynamic_bar_event_audio_recording"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_sports"
+        android:title="@string/dynamic_bar_event_sports"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+    <SwitchPreferenceCompat
+        android:key="ax_dynamic_bar_event_promoted_ongoing"
+        android:title="@string/dynamic_bar_event_promoted_ongoing"
+        android:defaultValue="true"
+        android:persistent="false" />
+
+</PreferenceScreen>
