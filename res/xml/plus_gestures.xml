@@ -40,4 +40,15 @@
             android:min="1" />
     </PreferenceCategory>
 
+    <PreferenceCategory
+        android:key="swipe_gestures_category"
+        android:title="@string/plus_swipe_category_title">
+
+        <com.crdroid.settings.preferences.SystemSettingSwitchPreference
+            android:key="three_finger_gesture"
+            android:title="@string/three_finger_gesture"
+            android:summary="@string/three_finger_gesture_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
 </PreferenceScreen>
