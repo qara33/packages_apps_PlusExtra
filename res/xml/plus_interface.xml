@@ -99,6 +99,15 @@
             android:title="@string/floating_rotation_button_title"
             android:summary="@string/floating_rotation_button_summary"
             android:defaultValue="true" />
+
+        <com.crdroid.settings.preferences.SecureSettingListPreference
+            android:key="display_engine_mode"
+            android:title="@string/display_engine_mode_title"
+            android:summary="%s"
+            android:dialogTitle="@string/display_engine_mode_title"
+            android:entries="@array/display_engine_mode_entries"
+            android:entryValues="@array/display_engine_mode_values"
+            android:defaultValue="0" />
     </PreferenceCategory>
 
 </PreferenceScreen>
