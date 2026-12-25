@@ -47,5 +47,18 @@
             android:dependency="adaptive_playback_enabled" />
     </PreferenceCategory>
 
+
+    <PreferenceCategory
+        android:key="messaging_category"
+        android:title="@string/plus_messaging_category_title">
+
+        <com.crdroid.settings.preferences.SystemSettingSwitchPreference
+            android:key="disable_flash_sms"
+            android:title="@string/disable_flash_sms_title"
+            android:summary="@string/disable_flash_sms_summary"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
 </PreferenceScreen>
+
 
