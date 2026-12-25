@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LOS+ Community Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:key="plus_interface_screen"
+    android:title="@string/plus_interface_title">
+
+    <PreferenceCategory
+        android:key="blur_category"
+        android:title="@string/blur_category_title">
+
+        <SwitchPreferenceCompat
+            android:key="window_blur_enabled"
+            android:title="@string/window_blur_enabled_title"
+            android:summary="@string/window_blur_enabled_summary"
+            android:defaultValue="true"
+            android:persistent="false" />
+
+        <com.crdroid.settings.preferences.SecureSettingSeekBarPreference
+            android:key="system_blur_radius"
+            android:title="@string/blur_intensity_title"
+            android:summary="@string/blur_intensity_summary"
+            android:defaultValue="0"
+            android:min="0"
+            android:max="150"
+            settings:interval="2"
+            android:dependency="window_blur_enabled" />
+
+        <com.crdroid.settings.preferences.SystemSettingSwitchPreference
+            android:key="qs_glass_rim_enabled"
+            android:title="@string/qs_glass_rim_enabled_title"
+            android:summary="@string/qs_glass_rim_enabled_summary"
+            android:defaultValue="true" />
+
+        <com.crdroid.settings.preferences.SecureSettingSwitchPreference
+            android:key="ax_blur_enabled"
+            android:title="@string/ax_blur_enabled_title"
+            android:summary="@string/ax_blur_enabled_summary"
+            android:defaultValue="false"
+            android:dependency="window_blur_enabled" />
+    </PreferenceCategory>
+
+</PreferenceScreen>
