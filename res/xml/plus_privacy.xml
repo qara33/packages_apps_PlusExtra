@@ -18,6 +18,12 @@
             android:title="@string/app_firewall_title"
             android:summary="@string/app_firewall_summary"
             android:fragment="com.losplus.extra.AppFirewallFragment" />
+
+        <Preference
+            android:key="hide_developer_status"
+            android:title="@string/hide_developer_status_title"
+            android:summary="@string/hide_developer_status_summary"
+            android:fragment="com.losplus.extra.HideDevStatusFragment" />
     </PreferenceCategory>
 
 </PreferenceScreen>
