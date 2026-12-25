@@ -20,4 +20,32 @@
             android:defaultValue="true" />
     </PreferenceCategory>
 
+
+    <PreferenceCategory
+        android:key="media_sound_category"
+        android:title="@string/plus_media_category_title">
+
+        <com.crdroid.settings.preferences.SystemSettingSwitchPreference
+            android:key="screenshot_shutter_sound"
+            android:title="@string/screenshot_shutter_sound_title"
+            android:summary="@string/screenshot_shutter_sound_summary"
+            android:defaultValue="true" />
+
+        <com.crdroid.settings.preferences.SystemSettingSwitchPreference
+            android:key="adaptive_playback_enabled"
+            android:title="@string/adaptive_playback_title"
+            android:summary="@string/adaptive_playback_summary"
+            android:defaultValue="false" />
+
+        <com.crdroid.settings.preferences.SystemSettingSeekBarPreference
+            android:key="adaptive_playback_timeout"
+            android:title="@string/adaptive_playback_timeout_title"
+            android:defaultValue="30"
+            android:min="10"
+            android:max="600"
+            settings:interval="10"
+            android:dependency="adaptive_playback_enabled" />
+    </PreferenceCategory>
+
 </PreferenceScreen>
+
