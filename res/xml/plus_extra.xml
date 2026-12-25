@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LOS+ Community Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="plus_extra_screen"
+    android:title="@string/plus_extra_title">
+
+    <Preference
+        android:key="plus_interface_category"
+        android:title="@string/plus_interface_title"
+        android:summary="@string/plus_interface_summary"
+        android:fragment="com.losplus.extra.InterfaceSettingsFragment" />
+
+    <Preference
+        android:key="plus_dynamic_bar_category"
+        android:title="@string/dynamic_bar_category_title"
+        android:summary="@string/plus_dynamic_bar_summary"
+        android:fragment="com.losplus.extra.DynamicBarSettingsFragment" />
+
+    <Preference
+        android:key="plus_gestures_category"
+        android:title="@string/plus_gestures_title"
+        android:summary="@string/plus_gestures_summary"
+        android:fragment="com.losplus.extra.GesturesSettingsFragment" />
+
+    <Preference
+        android:key="plus_privacy_category"
+        android:title="@string/plus_privacy_title"
+        android:summary="@string/plus_privacy_summary"
+        android:fragment="com.losplus.extra.PrivacySettingsFragment" />
+
+    <Preference
+        android:key="plus_misc_category"
+        android:title="@string/plus_misc_title"
+        android:summary="@string/plus_misc_summary"
+        android:fragment="com.losplus.extra.MiscSettingsFragment" />
+
+</PreferenceScreen>
