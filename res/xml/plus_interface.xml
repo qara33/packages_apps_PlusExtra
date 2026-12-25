@@ -89,5 +89,18 @@
             android:defaultValue="false" />
     </PreferenceCategory>
 
+
+    <PreferenceCategory
+        android:key="display_extras_category"
+        android:title="@string/plus_display_category_title">
+
+        <com.crdroid.settings.preferences.SystemSettingSwitchPreference
+            android:key="enable_rotation_button"
+            android:title="@string/floating_rotation_button_title"
+            android:summary="@string/floating_rotation_button_summary"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
 </PreferenceScreen>
+
 
