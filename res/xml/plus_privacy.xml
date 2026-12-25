@@ -12,6 +12,12 @@
     <PreferenceCategory
         android:key="app_isolation_category"
         android:title="@string/plus_app_isolation_category_title">
+
+        <Preference
+            android:key="app_firewall"
+            android:title="@string/app_firewall_title"
+            android:summary="@string/app_firewall_summary"
+            android:fragment="com.losplus.extra.AppFirewallFragment" />
     </PreferenceCategory>
 
 </PreferenceScreen>
