@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LOS+ Community Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:key="plus_gestures_screen"
+    android:title="@string/plus_gestures_title">
+
+    <PreferenceCategory
+        android:key="shake_gestures"
+        android:title="@string/shake_gestures_enabled_title">
+
+        <com.crdroid.settings.preferences.SystemSettingSwitchPreference
+            android:key="shake_gestures_enabled"
+            android:title="@string/shake_gestures_enabled_title"
+            android:summary="@string/shake_gestures_enabled_summary"
+            android:defaultValue="false" />
+
+        <com.crdroid.settings.preferences.SystemSettingListPreference
+            android:key="shake_gestures_action"
+            android:title="@string/shake_gestures_action_title"
+            android:summary="%s"
+            android:dialogTitle="@string/shake_gestures_action_title"
+            android:entries="@array/plus_shake_gestures_action_entries"
+            android:entryValues="@array/plus_shake_gestures_action_values"
+            android:defaultValue="0"
+            android:dependency="shake_gestures_enabled" />
+
+        <com.crdroid.settings.preferences.SystemSettingSeekBarPreference
+            android:key="shake_gestures_intensity"
+            android:title="@string/shake_gestures_intensity_title"
+            android:summary="@string/shake_gestures_intensity_summary"
+            android:dependency="shake_gestures_enabled"
+            android:defaultValue="3"
+            settings:interval="1"
+            android:max="12"
+            android:min="1" />
+    </PreferenceCategory>
+
+</PreferenceScreen>
