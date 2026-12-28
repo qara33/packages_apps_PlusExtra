@@ -6,20 +6,21 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
 
     <string name="plus_extra_title">Plus Extras</string>
+    <string name="plus_default_value_text">Default</string>
     <string name="plus_interface_title">Interface</string>
-    <string name="plus_interface_summary">Blur, glass rim, Quick Settings, and display options</string>
+    <string name="plus_interface_summary">Blur, Quick Settings, and display</string>
     <string name="plus_qs_category_title">Quick Settings</string>
     <string name="plus_display_category_title">Display</string>
-    <string name="plus_dynamic_bar_summary">Center island pill, lock screen chip, style, and lyrics</string>
-    <string name="plus_dynamic_bar_island_category_title">Island cutout</string>
+    <string name="plus_dynamic_bar_summary">Live activity pill, lock screen, style, and lyrics</string>
+    <string name="plus_dynamic_bar_island_category_title">Camera cutout</string>
     <string name="plus_dynamic_bar_lockscreen_category_title">Lock screen</string>
-    <string name="plus_dynamic_bar_style_category_title">Style &amp; behavior</string>
+    <string name="plus_dynamic_bar_style_category_title">Appearance &amp; behavior</string>
     <string name="plus_dynamic_bar_lyrics_category_title">Synced lyrics</string>
     <string name="plus_gestures_title">Gestures</string>
-    <string name="plus_gestures_summary">Double-chop shake actions and three-finger screenshot</string>
+    <string name="plus_gestures_summary">Shake actions and three-finger screenshot</string>
     <string name="plus_swipe_category_title">Swipe</string>
     <string name="plus_privacy_title">Privacy</string>
-    <string name="plus_privacy_summary">Firewall, app isolation, sensor block, clipboard, and secure flags</string>
+    <string name="plus_privacy_summary">Location, firewall, app isolation, sensors, and clipboard</string>
     <string name="plus_app_isolation_category_title">App isolation</string>
     <string name="plus_screen_security_category_title">Screen security</string>
     <string name="plus_misc_title">Miscellaneous</string>
@@ -29,73 +30,73 @@
     <string name="plus_messaging_category_title">Messaging</string>
 
     <!-- Floating rotation button -->
-    <string name="floating_rotation_button_title">Floating rotate button</string>
-    <string name="floating_rotation_button_summary">Show a floating rotate button when device is rotated</string>
+    <string name="floating_rotation_button_title">Rotation button</string>
+    <string name="floating_rotation_button_summary">Show a button to change orientation when rotating your device</string>
     <string name="display_engine_mode_title">Reality display engine</string>
 
     <!-- Ignore window secure -->
-    <string name="ignore_window_secure_title">Ignore window secure flags</string>
-    <string name="ignore_window_secure_summary">Remove screenshot and screenrecord limits for all apps. This can be convenient in some cases but may lead to privacy leaks.</string>
+    <string name="ignore_window_secure_title">Allow screenshots in secure apps</string>
+    <string name="ignore_window_secure_summary">Let screenshots and screen recordings capture protected apps. Use carefully.</string>
 
     <!-- Shake Gestures -->
-    <string name="shake_gestures_enabled_title">Shake Gestures</string>
+    <string name="shake_gestures_enabled_title">Shake gestures</string>
     <string name="shake_gestures_enabled_summary">Shake your device to perform actions</string>
-    <string name="shake_gestures_action_title">Shake Gestures Actions</string>
-    <string name="shake_gestures_intensity_title">Shake Gestures Intensity</string>
-    <string name="shake_gestures_intensity_summary">Adjust the sensitivity of shake gestures</string>
+    <string name="shake_gestures_action_title">Shake action</string>
+    <string name="shake_gestures_intensity_title">Shake sensitivity</string>
+    <string name="shake_gestures_intensity_summary">Adjust how firmly to shake your device</string>
 
     <!-- Three-fingers-swipe to screenshot -->
     <string name="three_finger_gesture">Swipe to screenshot</string>
     <string name="three_finger_gesture_summary">Swipe down with three fingers to take a screenshot</string>
 
     <!-- Flash SMS -->
-    <string name="disable_flash_sms_title">Disable Flash SMS</string>
-    <string name="disable_flash_sms_summary">Converts full-screen flash messages into standard text SMS.</string>
+    <string name="disable_flash_sms_title">Convert Flash SMS to text</string>
+    <string name="disable_flash_sms_summary">Save full-screen Flash SMS messages as regular texts</string>
 
-    <!-- Blur & Translucent -->
-    <string name="blur_category_title">Blur &amp; Translucent</string>
+    <!-- Blur & translucency -->
+    <string name="blur_category_title">Blur &amp; translucency</string>
     <string name="window_blur_enabled_title">Window blur</string>
-    <string name="window_blur_enabled_summary">Disable for instant system-wide translucent mode with zero blur GPU cost</string>
-    <string name="blur_intensity_title">Blur intensity (px)</string>
-    <string name="blur_intensity_summary">Live maximum window/shade blur radius (0 = device default)</string>
-    <string name="qs_glass_rim_enabled_title">Glass rim &amp; translucency</string>
-    <string name="qs_glass_rim_enabled_summary">Apply specular glass borders across QS, notifications, volume dialog, and Dynamic Bar</string>
-    <string name="qs_tile_shape_title">QS tile shape</string>
-    <string name="qs_require_unlock_title">Require unlock for sensitive QS tiles</string>
-    <string name="qs_require_unlock_summary">Ask for authentication before toggling connectivity, privacy, or system tiles on the lock screen</string>
-    <string name="notification_guts_kill_app_button_title">Kill app button in notifications</string>
-    <string name="notification_guts_kill_app_button_summary">Show a force stop button when long-pressing notifications from user apps</string>
+    <string name="window_blur_enabled_summary">Turn off for lighter translucent surfaces with less GPU usage</string>
+    <string name="blur_intensity_title">Blur intensity</string>
+    <string name="blur_intensity_summary">Maximum blur strength across windows and shade</string>
+    <string name="qs_glass_rim_enabled_title">Glass edges</string>
+    <string name="qs_glass_rim_enabled_summary">Add subtle glass borders to Quick Settings, notifications, volume panel, and Dynamic Bar</string>
+    <string name="qs_tile_shape_title">Tile shape</string>
+    <string name="qs_require_unlock_title">Require unlock for quick tiles</string>
+    <string name="qs_require_unlock_summary">Ask to unlock before changing connectivity, privacy, or system tiles from the lock screen</string>
+    <string name="notification_guts_kill_app_button_title">Force stop in notifications</string>
+    <string name="notification_guts_kill_app_button_summary">Show a Force stop action when touching and holding a notification</string>
 
     <!-- Dynamic Bar -->
     <string name="dynamic_bar_category_title">Dynamic Bar</string>
-    <string name="dynamic_bar_enabled_title">Enable Dynamic Bar</string>
+    <string name="dynamic_bar_enabled_title">Use Dynamic Bar</string>
     <string name="dynamic_bar_enabled_summary">Show live activities and notifications in an interactive pill</string>
     <string name="dynamic_bar_center_island_title">Center island mode</string>
-    <string name="dynamic_bar_center_island_summary">Anchor the Dynamic Bar around the center camera cutout</string>
-    <string name="dynamic_bar_island_height_title">Island height (dp)</string>
-    <string name="dynamic_bar_island_height_summary">Adjust pill height or ring size around the camera cutout (0 = auto)</string>
+    <string name="dynamic_bar_center_island_summary">Center the pill around the camera cutout</string>
+    <string name="dynamic_bar_island_height_title">Island height</string>
+    <string name="dynamic_bar_island_height_summary">Adjust pill height or ring size</string>
     <string name="dynamic_bar_island_style_title">Island style</string>
-    <string name="dynamic_bar_island_gap_title">Island width / gap (dp)</string>
-    <string name="dynamic_bar_island_gap_summary">Adjust center cutout gap/length (0 = auto match cutout width)</string>
-    <string name="dynamic_bar_island_x_offset_title">Island horizontal offset (dp)</string>
-    <string name="dynamic_bar_island_x_offset_summary">Shift pill/ring left (negative) or right (positive) to center on the camera lens</string>
-    <string name="dynamic_bar_island_y_offset_title">Island vertical offset (dp)</string>
-    <string name="dynamic_bar_island_y_offset_summary">Shift pill up (negative) or down (positive) to align with the camera lens</string>
+    <string name="dynamic_bar_island_gap_title">Island width</string>
+    <string name="dynamic_bar_island_gap_summary">Adjust width around the camera cutout</string>
+    <string name="dynamic_bar_island_x_offset_title">Horizontal position</string>
+    <string name="dynamic_bar_island_x_offset_summary">Move left or right to align with the camera lens</string>
+    <string name="dynamic_bar_island_y_offset_title">Vertical position</string>
+    <string name="dynamic_bar_island_y_offset_summary">Move up or down to align with the camera lens</string>
     <string name="dynamic_bar_keyguard_title">Lock screen chip</string>
     <string name="dynamic_bar_keyguard_summary">Show the Dynamic Bar chip on the lock screen</string>
     <string name="dynamic_bar_keyguard_battery_mode_title">Lock screen battery chip</string>
     <string name="dynamic_bar_compact_notifications_title">Compact notifications</string>
-    <string name="dynamic_bar_compact_notifications_summary">Keep notification chips slim in the Dynamic Bar</string>
+    <string name="dynamic_bar_compact_notifications_summary">Show notification alerts in a smaller pill</string>
     <string name="dynamic_bar_chip_morph_title">Morph animations</string>
-    <string name="dynamic_bar_chip_morph_summary">Animate chips smoothly into the expanded card</string>
+    <string name="dynamic_bar_chip_morph_summary">Smoothly expand pills into cards</string>
     <string name="dynamic_bar_haptics_title">Haptic feedback</string>
-    <string name="dynamic_bar_haptics_summary">Subtle vibration when tapping Dynamic Bar chips</string>
+    <string name="dynamic_bar_haptics_summary">Subtle vibration when tapping pills</string>
     <string name="dynamic_bar_clipboard_title">Clipboard</string>
     <string name="dynamic_bar_clipboard_summary">Show copied text and images in Dynamic Bar</string>
     <string name="dynamic_bar_events_title">Events</string>
     <string name="dynamic_bar_events_summary">Choose which activities appear in Dynamic Bar</string>
-    <string name="dynamic_bar_island_scale_title">Pill size (%)</string>
-    <string name="dynamic_bar_island_scale_summary">Scale pill width and height proportionally (0 = default)</string>
+    <string name="dynamic_bar_island_scale_title">Pill size</string>
+    <string name="dynamic_bar_island_scale_summary">Scale the pill proportionally</string>
     <string name="dynamic_bar_event_media">Media playback</string>
     <string name="dynamic_bar_event_call">Calls</string>
     <string name="dynamic_bar_event_notification">Notifications</string>
@@ -118,54 +119,54 @@
     <string name="dynamic_bar_lyrics_summary">Show synced lyrics inside the expanded media card</string>
     <string name="dynamic_bar_lyrics_language_title">Lyrics language</string>
 
-    <!-- App Firewall -->
-    <string name="app_firewall_title">App Firewall</string>
-    <string name="app_firewall_summary">Block Wi-Fi, mobile data, VPN, or all network access per app and manage permissions</string>
+    <!-- App firewall -->
+    <string name="app_firewall_title">App firewall</string>
+    <string name="app_firewall_summary">Control Wi-Fi, mobile data, and VPN access for each app</string>
 
-    <!-- Hide Developer Options -->
-    <string name="hide_developer_status_title">Hide Developer Options</string>
-    <string name="hide_developer_status_summary">Report ADB and Developer Options as disabled to selected apps</string>
+    <!-- Hide developer options -->
+    <string name="hide_developer_status_title">Hide developer options</string>
+    <string name="hide_developer_status_summary">Hide ADB and developer options from selected apps</string>
 
-    <!-- Hide App List -->
-    <string name="hide_applist_title">Hide App List</string>
-    <string name="hide_applist_summary">Isolate selected apps from queries by other non-system apps</string>
+    <!-- Hide app list -->
+    <string name="hide_applist_title">Hide app list</string>
+    <string name="hide_applist_summary">Prevent other apps from seeing selected apps</string>
 
     <!-- Screenshot sound -->
     <string name="screenshot_shutter_sound_title">Screenshot sound</string>
-    <string name="screenshot_shutter_sound_summary">Play sound when screenshot is taken</string>
+    <string name="screenshot_shutter_sound_summary">Play a sound when taking a screenshot</string>
 
     <!-- Adaptive playback -->
     <string name="adaptive_playback_title">Adaptive playback</string>
-    <string name="adaptive_playback_summary">Pause media when volume is muted and resume it by increasing volume within the timeout</string>
-    <string name="adaptive_playback_timeout_title">Playback timeout (seconds)</string>
+    <string name="adaptive_playback_summary">Pause media when volume is muted and resume when you raise the volume before the timeout</string>
+    <string name="adaptive_playback_timeout_title">Resume timeout</string>
 
     <!-- Sensor block -->
-    <string name="sensor_block_title">Sensor block per-package</string>
-    <string name="sensor_block_summary">Block access to motion sensors for selected apps to save battery</string>
+    <string name="sensor_block_title">Block app sensors</string>
+    <string name="sensor_block_summary">Restrict motion sensors for selected apps to save battery</string>
     <string name="add_sensor_block_package_title">Blocked apps</string>
-    <string name="add_sensor_block_package_summary">Block accelerometer, gyroscope, magnetometer, rotation, step, and environment sensors for selected apps</string>
+    <string name="add_sensor_block_package_summary">Choose apps blocked from motion, rotation, step, and environment sensors</string>
 
     <!-- Clipboard auto-clear -->
     <string name="clipboard_auto_clear_title">Clipboard auto-clear</string>
-    <string name="clipboard_auto_clear_summary">Clears the system clipboard after a timeout (does not delete keyboard clipboard history)</string>
+    <string name="clipboard_auto_clear_summary">Clear copied text and images automatically. Keyboard history isn\'t affected.</string>
     <string name="clipboard_auto_clear_timeout_title">Auto-clear timeout</string>
 
     <!-- Classic QS style -->
-    <string name="qs_panel_style_title">QS panel style</string>
-    <string name="qs_tile_icon_shape_title">Classic tile icon shape</string>
-    <string name="qs_tile_label_hide_title">Hide classic tile labels</string>
-    <string name="qs_tile_label_hide_summary">Show icons only in classic QS panel style</string>
+    <string name="qs_panel_style_title">Panel style</string>
+    <string name="qs_tile_icon_shape_title">Icon shape</string>
+    <string name="qs_tile_label_hide_title">Hide tile labels</string>
+    <string name="qs_tile_label_hide_summary">Show icons only in Classic style</string>
 
-    <!-- ax_blur -->
-    <string name="ax_blur_enabled_title">Advanced backdrop blur (ax_blur)</string>
-    <string name="ax_blur_enabled_summary">Use BlurEngine live backdrop blur on Dynamic Island, notifications, and shelf</string>
+    <!-- Enhanced blur -->
+    <string name="ax_blur_enabled_title">Enhanced blur</string>
+    <string name="ax_blur_enabled_summary">Live backdrop blur for Dynamic Bar, notifications, and Quick Settings</string>
 
     <!-- Privacy fake location -->
-    <string name="plus_fake_location_category_title">Fake location</string>
-    <string name="fake_location_enabled_title">Fake location for selected apps</string>
-    <string name="fake_location_enabled_summary">Return chosen coordinates only to selected apps (other apps and emergency calls keep real GPS)</string>
+    <string name="plus_fake_location_category_title">Mock location</string>
+    <string name="fake_location_enabled_title">Use mock location</string>
+    <string name="fake_location_enabled_summary">Share a chosen location with selected apps. Other apps and emergency calls keep real GPS.</string>
     <string name="fake_location_preset_title">Location preset</string>
     <string name="fake_location_apps_title">Target apps</string>
-    <string name="fake_location_apps_summary">Choose which user apps receive the fake location</string>
+    <string name="fake_location_apps_summary">Choose apps that receive the selected location</string>
 
 </resources>

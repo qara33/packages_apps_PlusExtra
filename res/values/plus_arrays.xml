@@ -47,7 +47,7 @@
     <!-- Dynamic Bar expanded card styles -->
     <string-array name="plus_dynamic_bar_card_style_entries">
         <item>Frosted</item>
-        <item>Shade colors</item>
+        <item>Match theme</item>
         <item>Solid black</item>
     </string-array>
 
@@ -70,8 +70,8 @@
 
     <!-- QS panel style -->
     <string-array name="plus_qs_panel_style_entries">
-        <item>Card style</item>
-        <item>Classic style</item>
+        <item>Card</item>
+        <item>Classic</item>
     </string-array>
 
     <string-array name="plus_qs_panel_style_values" translatable="false">
@@ -182,7 +182,7 @@
         <item>5 minutes</item>
         <item>10 minutes</item>
         <item>30 minutes</item>
-        <item>1 hour (default)</item>
+        <item>1 hour</item>
     </string-array>
 
     <string-array name="plus_clipboard_timeout_values" translatable="false">
