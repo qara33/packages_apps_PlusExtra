@@ -60,6 +60,22 @@
             android:defaultValue="false" />
     </PreferenceCategory>
 
+
+    <PreferenceCategory
+        android:key="gaming_category"
+        android:title="@string/plus_gaming_category_title">
+
+        <Preference
+            android:key="game_settings"
+            android:title="@string/game_space_title"
+            android:summary="@string/game_space_summary">
+            <intent
+                android:action="android.intent.action.MAIN"
+                android:targetPackage="com.android.gamespace"
+                android:targetClass="com.android.gamespace.settings.SettingsActivity" />
+        </Preference>
+    </PreferenceCategory>
+
 </PreferenceScreen>
 
 

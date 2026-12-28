@@ -20,14 +20,15 @@
     <string name="plus_gestures_summary">Shake actions and three-finger screenshot</string>
     <string name="plus_swipe_category_title">Swipe</string>
     <string name="plus_privacy_title">Privacy</string>
-    <string name="plus_privacy_summary">Location, firewall, app isolation, sensors, and clipboard</string>
+    <string name="plus_privacy_summary">App lock, location, firewall, isolation, sensors, and clipboard</string>
     <string name="plus_app_isolation_category_title">App isolation</string>
     <string name="plus_screen_security_category_title">Screen security</string>
     <string name="plus_misc_title">Miscellaneous</string>
-    <string name="plus_misc_summary">Notification actions, sound, media, and messaging</string>
+    <string name="plus_misc_summary">Notifications, sound, gaming, and messaging</string>
     <string name="plus_notifications_category_title">Notifications</string>
     <string name="plus_media_category_title">Media &amp; sound</string>
     <string name="plus_messaging_category_title">Messaging</string>
+    <string name="plus_gaming_category_title">Gaming</string>
 
     <!-- Floating rotation button -->
     <string name="floating_rotation_button_title">Rotation button</string>
@@ -168,5 +169,9 @@
     <string name="fake_location_preset_title">Location preset</string>
     <string name="fake_location_apps_title">Target apps</string>
     <string name="fake_location_apps_summary">Choose apps that receive the selected location</string>
+
+    <!-- Game space -->
+    <string name="game_space_title">Game Space</string>
+    <string name="game_space_summary">Manage gaming tools, notifications, and quick settings</string>
 
 </resources>

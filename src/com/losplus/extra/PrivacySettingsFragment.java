@@ -16,23 +16,45 @@ import androidx.preference.Preference;
 
 import com.android.settings.R;
 import com.android.settings.SettingsPreferenceFragment;
+import com.android.settings.security.applock.AppLockPreferenceController;
 
 public class PrivacySettingsFragment extends SettingsPreferenceFragment
         implements Preference.OnPreferenceChangeListener {
 
     private static final String KEY_FAKE_LOCATION_PRESET = "fake_location_preset";
+    private static final String KEY_APP_LOCK = "app_lock_settings_entry";
 
     private ListPreference mFakeLocationPreset;
+    private Preference mAppLockPref;
+    private AppLockPreferenceController mAppLockController;
 
     @Override
     public void onCreate(Bundle icicle) {
         super.onCreate(icicle);
         addPreferencesFromResource(R.xml.plus_privacy);
 
+        mAppLockPref = findPreference(KEY_APP_LOCK);
+        if (mAppLockPref != null && getContext() != null) {
+            mAppLockController = new AppLockPreferenceController(getContext(), KEY_APP_LOCK);
+            mAppLockPref.setVisible(mAppLockController.isAvailable());
+            if (mAppLockController.isAvailable()) {
+                mAppLockPref.setSummary(mAppLockController.getSummary());
+                mAppLockController.refreshSummaryAsync(mAppLockPref);
+            }
+        }
+
         mFakeLocationPreset = findPreference(KEY_FAKE_LOCATION_PRESET);
         if (mFakeLocationPreset != null) {
             mFakeLocationPreset.setValue(readCurrentLocationPreset());
             mFakeLocationPreset.setOnPreferenceChangeListener(this);
+        }
+    }
+
+    @Override
+    public void onResume() {
+        super.onResume();
+        if (mAppLockPref != null && mAppLockController != null && mAppLockController.isAvailable()) {
+            mAppLockController.refreshSummaryAsync(mAppLockPref);
         }
     }
 

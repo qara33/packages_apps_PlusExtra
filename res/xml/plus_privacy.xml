@@ -43,6 +43,12 @@
         android:title="@string/plus_app_isolation_category_title">
 
         <Preference
+            android:key="app_lock_settings_entry"
+            android:title="@string/app_lock_settings_title"
+            android:summary="@string/app_lock_settings_summary"
+            android:fragment="com.android.settings.security.applock.AppLockSettings" />
+
+        <Preference
             android:key="app_firewall"
             android:title="@string/app_firewall_title"
             android:summary="@string/app_firewall_summary"
