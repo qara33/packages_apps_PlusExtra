@@ -33,6 +33,12 @@
         android:fragment="com.losplus.extra.PrivacySettingsFragment" />
 
     <Preference
+        android:key="plus_spoofing_category"
+        android:title="@string/spoofing_category_title"
+        android:summary="@string/spoofing_category_summary"
+        android:fragment="com.losplus.extra.spoofing.SpoofingSettingsFragment" />
+
+    <Preference
         android:key="plus_misc_category"
         android:title="@string/plus_misc_title"
         android:summary="@string/plus_misc_summary"
