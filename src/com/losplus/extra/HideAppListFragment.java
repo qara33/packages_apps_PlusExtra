@@ -16,6 +16,9 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.UserHandle;
 import android.provider.Settings;
+import android.view.Menu;
+import android.view.MenuInflater;
+import android.view.MenuItem;
 
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
@@ -38,9 +41,15 @@ import java.util.concurrent.Executors;
  */
 public class HideAppListFragment extends SettingsPreferenceFragment {
 
+    private static final int MENU_SHOW_SYSTEM = Menu.FIRST + 1;
+    private static final String KEY_SHOW_SYSTEM_APPS = "show_system_apps";
+
     private final HideAppListUtils mUtils = new HideAppListUtils();
     private final Handler mMainHandler = new Handler(Looper.getMainLooper());
     private ExecutorService mExecutor;
+    private PreferenceScreen mScreen;
+    private boolean mShowSystemApps;
+    private int mLoadGeneration;
 
     private static final class AppEntry {
         final String packageName;
@@ -63,31 +72,79 @@ public class HideAppListFragment extends SettingsPreferenceFragment {
         if (activity != null) {
             activity.setTitle(R.string.hide_applist_title);
         }
+        if (icicle != null) {
+            mShowSystemApps = icicle.getBoolean(KEY_SHOW_SYSTEM_APPS, false);
+        }
         Context prefContext = getPrefContext();
-        PreferenceScreen screen = getPreferenceManager().createPreferenceScreen(prefContext);
-        screen.setTitle(R.string.hide_applist_title);
-        setPreferenceScreen(screen);
+        mScreen = getPreferenceManager().createPreferenceScreen(prefContext);
+        mScreen.setTitle(R.string.hide_applist_title);
+        setPreferenceScreen(mScreen);
 
+        mExecutor = Executors.newSingleThreadExecutor();
+        reloadApps();
+    }
+
+    @Override
+    public void onSaveInstanceState(Bundle outState) {
+        super.onSaveInstanceState(outState);
+        outState.putBoolean(KEY_SHOW_SYSTEM_APPS, mShowSystemApps);
+    }
+
+    @Override
+    public void onCreateOptionsMenu(Menu menu, MenuInflater inflater) {
+        super.onCreateOptionsMenu(menu, inflater);
+        MenuItem item = menu.add(Menu.NONE, MENU_SHOW_SYSTEM, Menu.NONE,
+                R.string.show_system_apps);
+        item.setCheckable(true);
+        item.setChecked(mShowSystemApps);
+        item.setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER);
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        if (item.getItemId() == MENU_SHOW_SYSTEM) {
+            mShowSystemApps = !mShowSystemApps;
+            item.setChecked(mShowSystemApps);
+            reloadApps();
+            return true;
+        }
+        return super.onOptionsItemSelected(item);
+    }
+
+    private void reloadApps() {
+        if (mScreen == null || mExecutor == null) {
+            return;
+        }
+        Context prefContext = getPrefContext();
+        mScreen.removeAll();
         Preference loading = new Preference(prefContext);
         loading.setTitle("Loading apps…");
         loading.setEnabled(false);
-        screen.addPreference(loading);
+        mScreen.addPreference(loading);
 
         final Context appContext = prefContext.getApplicationContext();
         final int userId = UserHandle.myUserId();
-        mExecutor = Executors.newSingleThreadExecutor();
+        final boolean showSystem = mShowSystemApps;
+        final int generation = ++mLoadGeneration;
         mExecutor.execute(() -> {
-            List<AppEntry> entries = loadApps(appContext);
-            mMainHandler.post(() -> bindApps(screen, appContext, userId, entries));
+            List<AppEntry> entries = loadApps(appContext, showSystem);
+            mMainHandler.post(() -> {
+                if (generation != mLoadGeneration) {
+                    return;
+                }
+                bindApps(mScreen, appContext, userId, entries);
+            });
         });
     }
 
-    private List<AppEntry> loadApps(Context appContext) {
+    private List<AppEntry> loadApps(Context appContext, boolean showSystem) {
         PackageManager pm = appContext.getPackageManager();
         Set<String> hidden = HideAppListUtils.getApps(appContext);
         List<AppEntry> entries = new ArrayList<>();
         for (ApplicationInfo ai : pm.getInstalledApplications(0)) {
-            if ((ai.flags & ApplicationInfo.FLAG_SYSTEM) != 0) {
+            boolean isSystem = (ai.flags & ApplicationInfo.FLAG_SYSTEM) != 0;
+            boolean isHidden = hidden.contains(ai.packageName);
+            if (!showSystem && isSystem && !isHidden) {
                 continue;
             }
             String label = ai.packageName;
@@ -105,7 +162,7 @@ public class HideAppListFragment extends SettingsPreferenceFragment {
             } catch (RuntimeException ignored) {
                 // Render without icon rather than failing the screen.
             }
-            entries.add(new AppEntry(ai.packageName, label, icon, hidden.contains(ai.packageName)));
+            entries.add(new AppEntry(ai.packageName, label, icon, isHidden));
         }
         entries.sort(Comparator
                 .comparing((AppEntry e) -> !e.checked)
@@ -122,7 +179,7 @@ public class HideAppListFragment extends SettingsPreferenceFragment {
         screen.removeAll();
         if (entries.isEmpty()) {
             Preference empty = new Preference(prefContext);
-            empty.setTitle("No user apps found");
+            empty.setTitle(mShowSystemApps ? "No apps found" : "No user apps found");
             empty.setEnabled(false);
             screen.addPreference(empty);
             return;
