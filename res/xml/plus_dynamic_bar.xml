@@ -57,6 +57,19 @@
             android:dependency="ax_dynamic_bar_center_island" />
 
         <com.crdroid.settings.preferences.SecureSettingSeekBarPreference
+            android:key="ax_dynamic_bar_island_width_offset_dp"
+            android:title="@string/dynamic_bar_island_width_offset_title"
+            android:summary="@string/dynamic_bar_island_width_offset_summary"
+            android:defaultValue="0"
+            settings:min="-12"
+            android:max="24"
+            settings:interval="1"
+            settings:showSign="true"
+            settings:units="dp"
+            settings:defaultValueText="@string/plus_default_value_text"
+            android:dependency="ax_dynamic_bar_center_island" />
+
+        <com.crdroid.settings.preferences.SecureSettingSeekBarPreference
             android:key="ax_dynamic_bar_island_x_offset_dp"
             android:title="@string/dynamic_bar_island_x_offset_title"
             android:summary="@string/dynamic_bar_island_x_offset_summary"

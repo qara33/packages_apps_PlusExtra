@@ -98,6 +98,8 @@
     <string name="dynamic_bar_events_summary">Choose which activities appear in Dynamic Bar</string>
     <string name="dynamic_bar_island_scale_title">Pill size</string>
     <string name="dynamic_bar_island_scale_summary">Scale the pill proportionally</string>
+    <string name="dynamic_bar_island_width_offset_title">Pill length</string>
+    <string name="dynamic_bar_island_width_offset_summary">Adjust collapsed pill width around the camera</string>
     <string name="dynamic_bar_event_media">Media playback</string>
     <string name="dynamic_bar_event_call">Calls</string>
     <string name="dynamic_bar_event_notification">Notifications</string>
