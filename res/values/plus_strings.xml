@@ -164,6 +164,21 @@
     <string name="ax_blur_enabled_title">Enhanced blur</string>
     <string name="ax_blur_enabled_summary">Live backdrop blur for Dynamic Bar, notifications, and Quick Settings</string>
 
+    <!-- Depth wallpaper -->
+    <string name="depth_wallpaper_category_title">Depth wallpaper</string>
+    <string name="depth_wallpaper_enabled_title">Enable depth wallpaper</string>
+    <string name="depth_wallpaper_enabled_summary">Layer a cutout subject image over the lockscreen clock</string>
+    <string name="depth_wallpaper_subject_title">Subject cutout image</string>
+    <string name="depth_wallpaper_subject_summary">Choose a transparent PNG cutout for the lockscreen foreground</string>
+    <string name="depth_wallpaper_subject_selected">Subject image selected</string>
+    <string name="depth_wallpaper_subject_error">Could not save the selected subject image</string>
+    <string name="depth_wallpaper_spatial_title">3D spatial effect</string>
+    <string name="depth_wallpaper_spatial_summary">Subtle tilt parallax driven by device motion</string>
+    <string name="depth_wallpaper_opacity_title">Subject opacity</string>
+    <string name="depth_wallpaper_offset_x_title">Horizontal offset</string>
+    <string name="depth_wallpaper_offset_y_title">Vertical offset</string>
+    <string name="depth_wallpaper_bottom_fade_title">Bottom fade</string>
+
     <!-- Privacy fake location -->
     <string name="plus_fake_location_category_title">Mock location</string>
     <string name="fake_location_enabled_title">Use mock location</string>
