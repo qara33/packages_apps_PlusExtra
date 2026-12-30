@@ -39,6 +39,10 @@
     <string name="ignore_window_secure_title">Allow screenshots in secure apps</string>
     <string name="ignore_window_secure_summary">Let screenshots and screen recordings capture protected apps. Use carefully.</string>
 
+    <!-- Hide screen capture status -->
+    <string name="hide_screen_capture_status_title">Hide screen capture status</string>
+    <string name="hide_screen_capture_status_summary">Stop apps from detecting screenshots and screen recordings.</string>
+
     <!-- Shake Gestures -->
     <string name="shake_gestures_enabled_title">Shake gestures</string>
     <string name="shake_gestures_enabled_summary">Shake your device to perform actions</string>
