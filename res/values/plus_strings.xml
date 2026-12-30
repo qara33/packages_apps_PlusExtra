@@ -53,6 +53,22 @@
     <string name="smart_pixels_pattern_title">Pixels disabled</string>
     <string name="smart_pixels_shift_timeout_title">Burn-in shift interval</string>
 
+    <!-- About -->
+    <string name="plus_about_title">About</string>
+    <string name="plus_about_name">𝚂αяιм 𝚁αѕσσℓ</string>
+    <string name="plus_about_role">Source Maintainer</string>
+    <string name="plus_about_bio">LineagePlus builds on LineageOS with thoughtful customization, refined visuals, and daily-driver stability.</string>
+    <string name="plus_about_github_label">GitHub</string>
+    <string name="plus_about_github_handle" translatable="false">\@TopexGuy</string>
+    <string name="plus_about_telegram_label">Telegram</string>
+    <string name="plus_about_telegram_handle" translatable="false">\@TopexGuy</string>
+    <string name="plus_about_community_label">TG Community</string>
+    <string name="plus_about_community_handle" translatable="false">\@TheToplexy</string>
+    <string name="plus_about_support_label">Support</string>
+    <string name="plus_about_support_action">UPI</string>
+    <string name="plus_about_dismiss">Dismiss</string>
+    <string name="plus_about_link_unavailable">No app available to open this link</string>
+
     <!-- Shake Gestures -->
     <string name="shake_gestures_enabled_title">Shake gestures</string>
     <string name="shake_gestures_enabled_summary">Shake your device to perform actions</string>
