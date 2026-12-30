@@ -179,6 +179,17 @@
     <string name="depth_wallpaper_offset_y_title">Vertical offset</string>
     <string name="depth_wallpaper_bottom_fade_title">Bottom fade</string>
 
+    <!-- Lockscreen clock -->
+    <string name="lockscreen_clock_category_title">Lockscreen clock</string>
+    <string name="lockscreen_clock_style_title">Clock style</string>
+    <string name="lockscreen_clock_glass_title">Liquid glass text</string>
+    <string name="lockscreen_clock_glass_summary">Blurred glass shader fill on supported clock styles</string>
+    <string name="lockscreen_clock_glass_intensity_title">Glass blur intensity</string>
+    <string name="lockscreen_clock_glass_lift_title">Glass highlight lift</string>
+    <string name="lockscreen_clock_opacity_title">Clock opacity</string>
+    <string name="lockscreen_clock_size_title">Clock size</string>
+    <string name="lockscreen_clock_margin_top_title">Top margin</string>
+
     <!-- Privacy fake location -->
     <string name="plus_fake_location_category_title">Mock location</string>
     <string name="fake_location_enabled_title">Use mock location</string>

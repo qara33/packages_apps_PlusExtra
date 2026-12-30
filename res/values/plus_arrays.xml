@@ -220,4 +220,31 @@
         <item>52.5200,13.4050</item>
     </string-array>
 
+    <!-- Curated lockscreen clock styles (MistOS / crDroid / Lunaris) -->
+    <string-array name="plus_lockscreen_clock_style_entries">
+        <item>Default</item>
+        <item>OnePlus (OOS)</item>
+        <item>Center Minimal</item>
+        <item>MIUI</item>
+        <item>Word Clock</item>
+        <item>Nothing</item>
+        <item>Classic Analog</item>
+        <item>iOS</item>
+        <item>HyperOS Art</item>
+        <item>Graffiti Art</item>
+    </string-array>
+
+    <string-array name="plus_lockscreen_clock_style_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>3</item>
+        <item>5</item>
+        <item>18</item>
+        <item>21</item>
+        <item>25</item>
+        <item>29</item>
+        <item>93</item>
+        <item>100</item>
+    </string-array>
+
 </resources>

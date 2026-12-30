@@ -48,28 +48,73 @@
 
 
     <PreferenceCategory
+        android:key="lockscreen_clock_category"
+        android:title="@string/lockscreen_clock_category_title">
+
+        <com.crdroid.settings.preferences.SecureSettingSwitchPreference
+            android:key="lock_screen_custom_clock_text_glass"
+            android:title="@string/lockscreen_clock_glass_title"
+            android:summary="@string/lockscreen_clock_glass_summary"
+            android:defaultValue="false" />
+
+        <com.crdroid.settings.preferences.SecureSettingSeekBarPreference
+            android:key="lock_screen_custom_clock_text_glass_intensity"
+            android:title="@string/lockscreen_clock_glass_intensity_title"
+            android:defaultValue="100"
+            android:min="0"
+            android:max="100"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="lock_screen_custom_clock_text_glass" />
+
+        <com.crdroid.settings.preferences.SecureSettingSeekBarPreference
+            android:key="lock_screen_custom_clock_text_glass_lift"
+            android:title="@string/lockscreen_clock_glass_lift_title"
+            android:defaultValue="25"
+            android:min="0"
+            android:max="100"
+            settings:interval="5"
+            settings:units="%"
+            android:dependency="lock_screen_custom_clock_text_glass" />
+
+        <com.crdroid.settings.preferences.SecureSettingSeekBarPreference
+            android:key="lock_screen_custom_clock_opacity"
+            android:title="@string/lockscreen_clock_opacity_title"
+            android:defaultValue="100"
+            android:min="10"
+            android:max="100"
+            settings:interval="5"
+            settings:units="%" />
+
+        <com.crdroid.settings.preferences.SecureSettingSeekBarPreference
+            android:key="lock_screen_custom_clock_size_scale"
+            android:title="@string/lockscreen_clock_size_title"
+            android:defaultValue="100"
+            android:min="50"
+            android:max="150"
+            settings:interval="5"
+            settings:units="%" />
+
+        <com.crdroid.settings.preferences.SecureSettingSeekBarPreference
+            android:key="lock_screen_custom_clock_margin_top"
+            android:title="@string/lockscreen_clock_margin_top_title"
+            android:defaultValue="20"
+            android:min="0"
+            android:max="200"
+            settings:interval="5"
+            settings:units="dp" />
+    </PreferenceCategory>
+
+
+    <PreferenceCategory
         android:key="depth_wallpaper_category"
         android:title="@string/depth_wallpaper_category_title">
-
-        <com.crdroid.settings.preferences.SystemSettingSwitchPreference
-            android:key="depth_wallpaper_enabled"
-            android:title="@string/depth_wallpaper_enabled_title"
-            android:summary="@string/depth_wallpaper_enabled_summary"
-            android:defaultValue="false" />
 
         <Preference
             android:key="depth_wallpaper_subject_picker"
             android:title="@string/depth_wallpaper_subject_title"
             android:summary="@string/depth_wallpaper_subject_summary"
-            android:dependency="depth_wallpaper_enabled"
             android:persistent="false" />
-
-        <com.crdroid.settings.preferences.SystemSettingSwitchPreference
-            android:key="depth_wallpaper_spatial_effect"
-            android:title="@string/depth_wallpaper_spatial_title"
-            android:summary="@string/depth_wallpaper_spatial_summary"
-            android:defaultValue="true"
-            android:dependency="depth_wallpaper_enabled" />
 
         <com.crdroid.settings.preferences.SystemSettingSeekBarPreference
             android:key="depth_wallpaper_opacity"
@@ -77,8 +122,7 @@
             android:defaultValue="255"
             android:min="0"
             android:max="255"
-            settings:interval="5"
-            android:dependency="depth_wallpaper_enabled" />
+            settings:interval="5" />
 
         <com.crdroid.settings.preferences.SystemSettingSeekBarPreference
             android:key="depth_wallpaper_offset_x"
@@ -87,8 +131,7 @@
             android:min="-200"
             android:max="200"
             settings:interval="5"
-            settings:units="dp"
-            android:dependency="depth_wallpaper_enabled" />
+            settings:units="dp" />
 
         <com.crdroid.settings.preferences.SystemSettingSeekBarPreference
             android:key="depth_wallpaper_offset_y"
@@ -97,8 +140,7 @@
             android:min="-200"
             android:max="200"
             settings:interval="5"
-            settings:units="dp"
-            android:dependency="depth_wallpaper_enabled" />
+            settings:units="dp" />
 
         <com.crdroid.settings.preferences.SystemSettingSeekBarPreference
             android:key="depth_wallpaper_bottom_fade"
@@ -107,8 +149,7 @@
             android:min="0"
             android:max="250"
             settings:interval="5"
-            settings:units="dp"
-            android:dependency="depth_wallpaper_enabled" />
+            settings:units="dp" />
     </PreferenceCategory>
 
 
